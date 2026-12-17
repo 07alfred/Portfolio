@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Alfred Robin Mathew, BCA first-year student at Jain University.">
+  <title>Alfred Robin Mathew | BCA Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&family=JetBrains+Mono&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">ARM <b>/</b> WEB</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button">Light</button>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+
+      <div class="container hero-grid">
+        <div>
+          <p class="label">Neighborhood network // Developer profile</p>
+          <h1><span class="hello">Hey, I'm</span> Alfred Robin Mathew</h1>
+          <p class="statement">Developer. Creator. Problem solver.</p>
+          <p class="role">BCA 1st-Year Student at Jain University</p>
+          <p class="typing-line">I'm currently <span id="typing">learning to code</span><span class="cursor" aria-hidden="true">|</span></p>
+          <p class="intro">An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.</p>
+
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#projects">Explore my projects</a>
+            <button class="btn btn-outline" id="resumeBtn" type="button">Download Resume</button>
+          </div>
+
+          <div class="social-row">
+            <a href="https://github.com/07alfred" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/alfred-robin-34667042b/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+          <p class="status">Status: ready for the next mission</p>
+        </div>
+
+        <!-- Original web pattern drawn with SVG (decoration only) -->
+        <div class="web" id="web" aria-hidden="true">
+          <svg viewBox="0 0 400 400">
+            <path pathLength="1" d="M200 200L395 200M200 200L369 298M200 200L298 369M200 200L200 395M200 200L103 369M200 200L31 298M200 200L5 200M200 200L31 103M200 200L102 31M200 200L200 5M200 200L298 31M200 200L369 102"/>
+            <path class="rings" pathLength="1" d="M235 200Q228 207 230 218Q220 220 218 230Q207 228 200 235Q193 228 182 230Q180 220 170 218Q172 207 165 200Q172 193 170 182Q180 180 182 170Q193 172 200 165Q207 172 218 170Q220 180 230 182Q228 193 235 200M270 200Q255 215 261 235Q241 241 235 261Q215 255 200 270Q185 255 165 261Q159 241 139 235Q145 215 130 200Q145 185 139 165Q159 159 165 139Q185 145 200 130Q215 145 235 139Q241 159 261 165Q255 185 270 200M310 200Q287 223 295 255Q264 264 255 295Q223 287 200 310Q177 287 145 295Q136 264 105 255Q113 223 90 200Q113 177 105 145Q136 136 145 105Q177 113 200 90Q223 113 255 105Q264 136 295 145Q287 177 310 200M350 200Q319 232 330 275Q287 287 275 330Q232 319 200 350Q168 319 125 330Q113 287 70 275Q81 232 50 200Q81 168 70 125Q113 113 125 70Q168 81 200 50Q232 81 275 70Q287 113 330 125Q319 168 350 200M388 200Q349 240 363 294Q309 309 294 363Q240 349 200 388Q160 349 106 363Q91 309 37 294Q51 240 12 200Q51 160 37 106Q91 91 106 37Q160 51 200 12Q240 51 294 37Q309 91 363 106Q349 160 388 200"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section alt" id="about">
+      <div class="container reveal">
+        <p class="label">01 // The person behind the mask</p>
+        <h2>About me</h2>
+        <p class="section-note">These are starter paragraphs. Edit them so they sound like you.</p>
+        <div class="about-layout">
+          <!-- Replace images/profile.svg with your photo, e.g. images/me.jpg -->
+          <aside class="record card">
+            <img src="images/profile.svg" alt="Profile photo placeholder for Alfred Robin Mathew" width="400" height="460" loading="lazy">
+            <dl>
+              <dt>Name</dt><dd>Alfred Robin Mathew</dd>
+              <dt>Role</dt><dd>BCA student</dd>
+              <dt>Year</dt><dd>First year</dd>
+              <dt>Institution</dt><dd>Jain University</dd>
+              <dt>Status</dt><dd>Learning and building</dd>
+            </dl>
+          </aside>
+          <div class="grid about-grid">
+          <article class="card">
+            <h3>Education</h3>
+            <p>I am in the first year of the Bachelor of Computer Applications (BCA) programme at Jain University.</p>
+          </article>
+          <article class="card">
+            <h3>Why BCA</h3>
+            <p>I chose BCA because I want to understand how software is made and learn by building things myself.</p>
+          </article>
+          <article class="card">
+            <h3>Interest in computer science</h3>
+            <p>I am curious about how computers solve problems, store data and talk to each other.</p>
+          </article>
+          <article class="card">
+            <h3>Programming interests</h3>
+            <p>I am exploring web development and beginner programming in languages such as Python and C.</p>
+          </article>
+          <article class="card">
+            <h3>Learning goals</h3>
+            <p>This year I want to strengthen my programming basics, practise problem-solving and finish small projects.</p>
+          </article>
+          <article class="card">
+            <h3>Career aspirations</h3>
+            <p>I hope to grow into a skilled software professional. I am still exploring which area suits me best.</p>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section" id="skills">
+      <div class="container reveal">
+        <p class="label">02 // Skills &amp; abilities</p>
+        <h2>Technical skills</h2>
+        <p class="section-note">A first-year toolkit that is still growing.</p>
+        <!-- EDIT: delete any <li> you have not learned yet.
+             Change the label to "Learning", "Beginner" or "Comfortable". -->
+        <div class="grid skill-grid">
+          <article class="card">
+            <h3>Languages</h3>
+            <ul class="skill-list">
+              <li>C <span>Learning</span></li>
+              <li>Python <span>Learning</span></li>
+              <li>Java <span>Learning</span></li>
+              <li>JavaScript <span>Learning</span></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Frontend systems</h3>
+            <ul class="skill-list">
+              <li>HTML <span>Learning</span></li>
+              <li>CSS <span>Learning</span></li>
+              <li>JavaScript <span>Learning</span></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Core computer science</h3>
+            <ul class="skill-list">
+              <li>Data Structures and Algorithms <span>Learning</span></li>
+              <li>Object-Oriented Programming <span>Learning</span></li>
+              <li>Database Management Systems <span>Learning</span></li>
+              <li>Computer Networks <span>Learning</span></li>
+              <li>Operating Systems <span>Learning</span></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Tools and platforms</h3>
+            <ul class="skill-list">
+              <li>Git and GitHub <span>Learning</span></li>
+              <li>VS Code <span>Learning</span></li>
+              <li>MySQL <span>Learning</span></li>
+              <li>Linux basics <span>Learning</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ACHIEVEMENTS (highlight section) ========== -->
+    <section class="section spotlight" id="achievements">
+      <div class="container reveal">
+        <p class="label">Milestones</p>
+        <h2>Achievements</h2>
+        <p class="section-note">Every card below is a <strong>sample placeholder</strong>, not a real achievement. Replace each with a genuine one, or delete it.</p>
+
+        <div class="filters" data-target="#achievementGrid" role="group" aria-label="Filter achievements">
+          <button type="button" class="active" data-filter="all">All</button>
+          <button type="button" data-filter="academic">Academic</button>
+          <button type="button" data-filter="programming">Programming</button>
+          <button type="button" data-filter="project">Projects</button>
+          <button type="button" data-filter="event">Events</button>
+          <button type="button" data-filter="learning">Learning</button>
+          <button type="button" data-filter="leadership">Leadership</button>
+        </div>
+
+        <!-- To add an achievement, copy one whole <article> and edit it.
+             data-category controls which filter shows it.
+             data-link: paste a proof or external URL between the quotes. -->
+        <div class="grid" id="achievementGrid">
+          <article class="card item" data-category="academic">
+            <img src="images/certificate.svg" alt="Proof image placeholder for an academic achievement" loading="lazy">
+            <span class="tag">Academic</span><span class="sample">Sample</span>
+            <h3>[Semester result or academic award]</h3>
+            <p>Describe your result, subject rank or department recognition.</p>
+            <p class="date">Academic year: [20XX–XX]</p>
+            <button type="button" class="link-btn" data-link="">View link</button>
+          </article>
+          <article class="card item" data-category="programming">
+            <img src="images/certificate.svg" alt="Proof image placeholder for a programming achievement" loading="lazy">
+            <span class="tag">Programming</span><span class="sample">Sample</span>
+            <h3>[Coding challenge or competition]</h3>
+            <p>For example, HackerRank problems solved. State the true count.</p>
+            <p class="date">Date: [Month Year]</p>
+            <button type="button" class="link-btn" data-link="">View link</button>
+          </article>
+          <article class="card item" data-category="project">
+            <img src="images/certificate.svg" alt="Proof image placeholder for a project achievement" loading="lazy">
+            <span class="tag">Project</span><span class="sample">Sample</span>
+            <h3>[Project you completed]</h3>
+            <p>Say what you built, what it does and what you learned.</p>
+            <p class="date">Date: [Month Year]</p>
+            <button type="button" class="link-btn" data-link="">View link</button>
+          </article>
+          <article class="card item" data-category="event">
+            <img src="images/certificate.svg" alt="Proof image placeholder for a technical event" loading="lazy">
+            <span class="tag">Technical event</span><span class="sample">Sample</span>
+            <h3>[Hackathon, workshop or presentation]</h3>
+            <p>Name the event, your role and the outcome.</p>
+            <p class="date">Date: [Month Year]</p>
+            <button type="button" class="link-btn" data-link="">View link</button>
+          </article>
+          <article class="card item" data-category="learning">
+            <img src="images/certificate.svg" alt="Proof image placeholder for a learning achievement" loading="lazy">
+            <span class="tag">Learning</span><span class="sample">Sample</span>
+            <h3>[Online course or NPTEL certification]</h3>
+            <p>Name the course, platform and main topics covered.</p>
+            <p class="date">Date: [Month Year]</p>
+            <button type="button" class="link-btn" data-link="">View link</button>
+          </article>
+          <article class="card item" data-category="leadership">
+            <img src="images/certificate.svg" alt="Proof image placeholder for a leadership achievement" loading="lazy">
+            <span class="tag">Leadership and community</span><span class="sample">Sample</span>
+            <h3>[Volunteering or peer-learning session]</h3>
+            <p>Describe what you organised or how you helped others.</p>
+            <p class="date">Date: [Month Year]</p>
+            <button type="button" class="link-btn" data-link="">View link</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section" id="projects">
+      <div class="container reveal">
+        <p class="label">03 // Mission log</p>
+        <h2>Selected projects</h2>
+        <p class="section-note">Project ideas to build. Change each status once you start or finish one, and delete the rest.</p>
+
+        <div class="filters" data-target="#projectGrid" role="group" aria-label="Filter projects">
+          <button type="button" class="active" data-filter="all">All</button>
+          <button type="button" data-filter="web">Web</button>
+          <button type="button" data-filter="python">Python</button>
+        </div>
+
+        <!-- data-link: paste your repository or demo URL between the quotes -->
+        <div class="grid" id="projectGrid">
+          <article class="card item project" data-category="web">
+            <img src="images/project.svg" alt="Preview placeholder for Personal Portfolio Website" loading="lazy">
+            <p class="number">Mission 001</p>
+            <h3>Personal Portfolio Website</h3>
+            <p>This website: a responsive page to share my learning journey.</p>
+            <p class="tech">HTML, CSS, JavaScript</p>
+            <span class="sample">Status: in progress</span>
+            <div class="btn-row">
+              <button type="button" class="link-btn" data-link="">GitHub repository</button>
+              <button type="button" class="link-btn" data-link="#home">Live demo</button>
+            </div>
+          </article>
+          <article class="card item project" data-category="web">
+            <img src="images/project.svg" alt="Preview placeholder for Simple Calculator" loading="lazy">
+            <p class="number">Mission 002</p>
+            <h3>Simple Calculator</h3>
+            <p>A browser calculator for basic arithmetic with clear and delete keys.</p>
+            <p class="tech">HTML, CSS, JavaScript</p>
+            <span class="sample">Status: project idea</span>
+            <div class="btn-row">
+              <button type="button" class="link-btn" data-link="">GitHub repository</button>
+              <button type="button" class="link-btn" data-link="">Live demo</button>
+            </div>
+          </article>
+          <article class="card item project" data-category="python">
+            <img src="images/project.svg" alt="Preview placeholder for Student Record Management System" loading="lazy">
+            <p class="number">Mission 003</p>
+            <h3>Student Record Management System</h3>
+            <p>Add, search, update and delete student records from a menu.</p>
+            <p class="tech">Python</p>
+            <span class="sample">Status: project idea</span>
+            <div class="btn-row">
+              <button type="button" class="link-btn" data-link="">GitHub repository</button>
+              <button type="button" class="link-btn" data-link="">Live demo</button>
+            </div>
+          </article>
+          <article class="card item project" data-category="web">
+            <img src="images/project.svg" alt="Preview placeholder for To-Do List Application" loading="lazy">
+            <p class="number">Mission 004</p>
+            <h3>To-Do List Application</h3>
+            <p>Add tasks, mark them done and remove them.</p>
+            <p class="tech">JavaScript, HTML, CSS</p>
+            <span class="sample">Status: project idea</span>
+            <div class="btn-row">
+              <button type="button" class="link-btn" data-link="">GitHub repository</button>
+              <button type="button" class="link-btn" data-link="">Live demo</button>
+            </div>
+          </article>
+          <article class="card item project" data-category="python">
+            <img src="images/project.svg" alt="Preview placeholder for Library Management System" loading="lazy">
+            <p class="number">Mission 005</p>
+            <h3>Library Management System</h3>
+            <p>Track books, members, and issue and return dates in a database.</p>
+            <p class="tech">Python, MySQL</p>
+            <span class="sample">Status: project idea</span>
+            <div class="btn-row">
+              <button type="button" class="link-btn" data-link="">GitHub repository</button>
+              <button type="button" class="link-btn" data-link="">Live demo</button>
+            </div>
+          </article>
+          <article class="card item project" data-category="python">
+            <img src="images/project.svg" alt="Preview placeholder for Number Guessing Game" loading="lazy">
+            <p class="number">Mission 006</p>
+            <h3>Number Guessing Game</h3>
+            <p>Guess a random number with "too high" and "too low" hints.</p>
+            <p class="tech">Python</p>
+            <span class="sample">Status: project idea</span>
+            <div class="btn-row">
+              <button type="button" class="link-btn" data-link="">GitHub repository</button>
+              <button type="button" class="link-btn" data-link="">Live demo</button>
+            </div>
+          </article>
+          <article class="card item project" data-category="web">
+            <img src="images/project.svg" alt="Preview placeholder for Tic-Tac-Toe Game" loading="lazy">
+            <p class="number">Mission 007</p>
+            <h3>Tic-Tac-Toe Game</h3>
+            <p>A two-player game that detects wins and draws.</p>
+            <p class="tech">HTML, CSS, JavaScript</p>
+            <span class="sample">Status: project idea</span>
+            <div class="btn-row">
+              <button type="button" class="link-btn" data-link="">GitHub repository</button>
+              <button type="button" class="link-btn" data-link="">Live demo</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS ========== -->
+    <section class="section alt" id="certifications">
+      <div class="container reveal">
+        <p class="label">Credentials</p>
+        <h2>Certifications</h2>
+        <p class="section-note">Placeholders only. Add a certificate after you have earned it.</p>
+        <!-- Replace the img src with your certificate image; the preview uses it -->
+        <div class="grid">
+          <article class="card cert">
+            <img src="images/certificate.svg" alt="Programming certificate placeholder" loading="lazy">
+            <h3>[Programming certificate]</h3>
+            <p>Issued by: [Organisation]</p>
+            <p class="date">Completed: [Month Year]</p>
+            <button type="button" class="btn btn-outline view-cert">View certificate</button>
+          </article>
+          <article class="card cert">
+            <img src="images/certificate.svg" alt="Python certification placeholder" loading="lazy">
+            <h3>[Python certification]</h3>
+            <p>Issued by: [Organisation]</p>
+            <p class="date">Completed: [Month Year]</p>
+            <button type="button" class="btn btn-outline view-cert">View certificate</button>
+          </article>
+          <article class="card cert">
+            <img src="images/certificate.svg" alt="Web development certification placeholder" loading="lazy">
+            <h3>[Web development certification]</h3>
+            <p>Issued by: [Organisation]</p>
+            <p class="date">Completed: [Month Year]</p>
+            <button type="button" class="btn btn-outline view-cert">View certificate</button>
+          </article>
+          <article class="card cert">
+            <img src="images/certificate.svg" alt="Database certification placeholder" loading="lazy">
+            <h3>[Database certification]</h3>
+            <p>Issued by: [Organisation]</p>
+            <p class="date">Completed: [Month Year]</p>
+            <button type="button" class="btn btn-outline view-cert">View certificate</button>
+          </article>
+          <article class="card cert">
+            <img src="images/certificate.svg" alt="Technical workshop certificate placeholder" loading="lazy">
+            <h3>[Technical workshop certificate]</h3>
+            <p>Issued by: [Organisation]</p>
+            <p class="date">Completed: [Month Year]</p>
+            <button type="button" class="btn btn-outline view-cert">View certificate</button>
+          </article>
+          <article class="card cert">
+            <img src="images/certificate.svg" alt="Online course completion certificate placeholder" loading="lazy">
+            <h3>[Online course completion]</h3>
+            <p>Issued by: [Platform]</p>
+            <p class="date">Completed: [Month Year]</p>
+            <button type="button" class="btn btn-outline view-cert">View certificate</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ACTIVITIES ========== -->
+    <section class="section" id="activities">
+      <div class="container reveal">
+        <p class="label">04 // Field experience</p>
+        <h2>Workshops and activities</h2>
+        <p class="section-note">Keep only what you actually attended, newest first.</p>
+        <ol class="timeline">
+          <li><h3>College workshop</h3><p>[Date] · [Topic and what you learned]</p></li>
+          <li><h3>Technical seminar</h3><p>[Date] · [Seminar title and speaker]</p></li>
+          <li><h3>Coding bootcamp</h3><p>[Date] · [Organiser and skills practised]</p></li>
+          <li><h3>Hackathon</h3><p>[Date] · [Event name and your role]</p></li>
+          <li><h3>Department activity</h3><p>[Date] · [Activity and your part in it]</p></li>
+          <li><h3>Tech fest</h3><p>[Date] · [Fest name and events joined]</p></li>
+          <li><h3>Volunteering</h3><p>[Date] · [How you helped]</p></li>
+          <li><h3>Peer-learning session</h3><p>[Date] · [What you taught or studied together]</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section class="section alt" id="education">
+      <div class="container reveal">
+        <p class="label">Training records</p>
+        <h2>Education</h2>
+        <ol class="timeline">
+          <li>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>Jain University (college and university)</p>
+            <p>Current year: First year</p>
+            <p>Expected graduation: [Year]</p>
+          </li>
+          <li>
+            <h3>[Previous qualification, e.g. Class 12]</h3>
+            <p>[School or college name] · [Board]</p>
+            <p>Completed: [Year]</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact">
+      <div class="container reveal">
+        <p class="label">05 // Send the signal</p>
+        <h2>Your friendly neighborhood developer is here.</h2>
+        <p class="section-note">Have an idea, opportunity, or challenge? Let's build something great together.</p>
+        <p class="label">Signal channel open</p>
+        <p class="cta"><a class="btn btn-primary" href="mailto:alfred.rmk@gmail.com">Email me</a></p>
+        <div class="contact-grid">
+          <ul class="contact-list card">
+            <!-- To change the email, edit BOTH places on the next line and the button below -->
+            <li><strong>Email</strong><a id="emailLink" href="mailto:alfred.rmk@gmail.com">alfred.rmk@gmail.com</a></li>
+            <li><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/alfred-robin-34667042b/" target="_blank" rel="noopener">alfred-robin</a></li>
+            <li><strong>GitHub</strong><a href="https://github.com/07alfred" target="_blank" rel="noopener">07alfred</a></li>
+            <li><strong>Location</strong><span>[City, State] (optional)</span></li>
+          </ul>
+
+          <form class="card" id="contactForm" novalidate>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name">
+            <small class="error" id="nameError"></small>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email">
+            <small class="error" id="emailError"></small>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject">
+            <small class="error" id="subjectError"></small>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+            <small class="error" id="messageError"></small>
+
+            <button type="submit" class="btn btn-primary">Open in email app</button>
+            <p class="form-status" id="formStatus" role="status">This site has no server. The button prepares a draft in your own email app.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Alfred Robin Mathew. Built with HTML, CSS and JavaScript.</p>
+    <p><a href="https://github.com/07alfred" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/alfred-robin-34667042b/" target="_blank" rel="noopener">LinkedIn</a></p>
+    <p class="label">End of mission // See you around the web</p>
+  </footer>
+
+  <button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button>
+
+  <!-- Certificate preview popup -->
+  <dialog class="modal" id="certModal" aria-labelledby="modalTitle">
+    <h3 id="modalTitle"></h3>
+    <img id="modalImg" src="images/certificate.svg" alt="">
+    <button type="button" class="btn btn-primary" id="modalClose">Close</button>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
