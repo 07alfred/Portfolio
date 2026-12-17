@@ -8,7 +8,7 @@
       images/     placeholder pictures
       assets/     create this for resume.pdf
 
-To build it by hand: make the folder, then css, js and images inside it, and save each file in its place.
+
 
 ## Run it
 Unzip, then double-click index.html. No installation or server needed.
@@ -27,10 +27,7 @@ Unzip, then double-click index.html. No installation or server needed.
 - Certificates: change the title, issuer, date and image (View certificate shows that image).
 - Activities and Education: replace everything in [square brackets].
 - Typing phrases: the phrases list in js/script.js.
-- Colours: the variables at the top of css/style.css.
-
-## Before you publish
-Search index.html for "[" and "Sample" and fix or delete every match.
+- Colours: the variables at the top of css/style.css
 
 ## Theme
 Web-themed midnight navy, red and blue. Fonts (Bebas Neue, Inter, JetBrains Mono) load from Google Fonts;
